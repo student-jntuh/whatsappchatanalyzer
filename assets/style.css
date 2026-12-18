@@ -1,0 +1,150 @@
+<style>
+
+/* Main Background and Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"]  {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Base Theme overrides */
+.stApp {
+    background-color: #12181b; 
+    color: #e0e0e0;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #192226;
+    border-right: 1px solid #233137;
+}
+
+.sidebar-title {
+    color: #1DB954;
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.sidebar-title span {
+    color: #d0dce2 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadioButton"] label p,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] label p,
+[data-testid="stSidebar"] [data-testid="stSelectbox"] label p,
+[data-testid="stSidebar"] .stRadio label,
+[data-testid="stSidebar"] .stFileUploader label,
+[data-testid="stSidebar"] .stSelectbox label,
+[data-testid="stSidebar"] label p,
+[data-testid="stSidebar"] label span {
+    color: #ffffff !important;
+}
+
+/* Metric Cards & Streamlit Metric styling */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricLabel"] div,
+[data-testid="stMetricLabel"] span {
+    color: #a0b0b9 !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] p,
+[data-testid="stMetricValue"] div,
+[data-testid="stMetricValue"] span {
+    color: #ffffff !important;
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+}
+
+.metric-container {
+    background: linear-gradient(145deg, #1d2529, #171d20);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 4px 4px 10px #0b0e10, -4px -4px 10px #1d252a;
+    border: 1px solid #233137;
+    margin-bottom: 1rem;
+}
+.metric-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 5px 0;
+}
+.metric-label {
+    font-size: 0.9rem;
+    color: #8c9ea6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.metric-trend-up {
+    color: #1DB954;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* Titles and Headers */
+h1, h2, h3 {
+    color: #ffffff !important;
+}
+
+/* File Uploader styling */
+.uploadedFile {
+    border: 2px dashed #1DB954 !important;
+    border-radius: 12px;
+    background-color: #1a2226 !important;
+    padding: 30px;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #1DB954;
+    color: #12181b;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 24px;
+    font-weight: 700;
+    transition: all 0.2s ease-in-out;
+}
+.stButton > button:hover {
+    background-color: #1ed760;
+    transform: scale(1.02);
+}
+
+/* Streamlit Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 24px;
+    background-color: transparent;
+}
+.stTabs [data-baseweb="tab"] {
+    height: 50px;
+    white-space: pre-wrap;
+    background-color: transparent;
+    border-radius: 4px 4px 0px 0px;
+    gap: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.stTabs [aria-selected="true"] {
+    background-color: #1DB954 !important;
+    color: #12181b !important;
+    border-radius: 8px;
+}
+.stTabs [aria-selected="false"] {
+    color: #8c9ea6 !important;
+}
+
+/* Charts Containers */
+.plot-container > div {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Hide default streamlit menu */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+</style>
